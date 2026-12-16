@@ -1,0 +1,38 @@
+# Thu vien ben thu ba (nang nhat)
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Thu muc build & cache cua Next.js / Vercel
+.next/
+out/
+build/
+.vercel/
+
+# Thu muc bien dich & test cua Hardhat
+artifacts/
+cache/
+types/
+typechain-types/
+coverage/
+coverage.json
+
+# File chua Private Key & API Key (tuyet doi khong day len GitHub)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# File rac cua he dieu hanh va log
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
