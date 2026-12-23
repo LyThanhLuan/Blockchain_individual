@@ -1,0 +1,5 @@
+{
+  "framework": "nextjs",
+  "installCommand": "npm install --legacy-peer-deps",
+  "buildCommand": "NEXT_PUBLIC_IGNORE_BUILD_ERROR=true npx next build"
+}
